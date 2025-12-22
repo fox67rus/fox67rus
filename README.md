@@ -1,13 +1,3 @@
-Библиотека
-
-
-Аккаунт
-
-Инкогнито Беседа
-поправь моё резюме на гитхаб. Добавь те навыки, которые у меня есть ))
-Сделай минималистичный стиль, убери выпадающие списки
-
-
 # 👋 Привет! Я — Лена @fox67rus
 !Python
 !Telegram Bot
@@ -77,16 +67,6 @@ _Спасибо, что заглянули!_
 fox67rus/fox67rus is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 You can click the Preview link to take a look at your changes.
 --->
-2 шага выполнено
-GitHub Profile Resume
-Документ
-
-Обновил твоё резюме с учётом всех навыков в области автоматизации. Убрал выпадающие списки (<details>) для минималистичного стиля, добавил бейджи для n8n, Make, PostgreSQL, Supabase, Docker, Bash и SQL. Переструктурировал hard skills в горизонтальный формат (категории вместо текстовых описаний), а soft skills оставил компактными пунктами. Проекты теперь представлены конкретнее, без заглушки. Всё просто, понятно и красиво! 🚀
-
-
-
-
-
 
 GitHub Profile Resume
 
