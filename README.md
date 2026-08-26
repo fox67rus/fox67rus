@@ -1,10 +1,16 @@
-# 👋 Привет! Я — Лена @fox67rus
+# 👋 Привет! Я Лена (@fox67rus)
 
+**AI-инженер: RAG-системы, автоматизация процессов и архитектура**
+
+Я проектирую и внедряю кастомные ИИ-решения: от сложных RAG-пайплайнов с семантическим поиском до гибридных серверных автоматизаций. Объединяю скорость low-code инструментов с надежностью локальной инфраструктуры и серверного кода на Python.
+
+---
+
+## 🧰 Технический стек и компетенции
 ![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white)
 ![Telegram Bot](https://img.shields.io/badge/Telegram-Bot-blue?logo=telegram)
 ![OpenAI](https://img.shields.io/badge/OpenAI-API-4B0082?logo=openai&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-Automation-red?logo=n8n)
-![Make](https://img.shields.io/badge/Make-Workflows-orange)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Database-336791?logo=postgresql&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-Backend-3FCF8E?logo=supabase&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-Containers-2496ED?logo=docker&logoColor=white)
@@ -13,68 +19,15 @@
 ![Bash](https://img.shields.io/badge/Bash-Scripting-4EAA25?logo=gnu-bash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-Queries-CC2927?logo=amazon-rds&logoColor=white)
 
-👀 Я люблю упрощать процессы, автоматизировать рутину и собирать понятные инструменты, которые экономят время. **Инженер простоты** — вот моё кредо 😉
-
----
-
-## 🧰 Hard Skills
-
-**Программирование & Скрипты**  
-Python · Bash · SQL · JSON · REST API
-
-**Автоматизация Low-code**  
-n8n · Webhook-сценарии · API · Telegram Bot
-
-**Базы данных**  
-PostgreSQL · Supabase · Excel (openpyxl, pandas)
-
-**AI & LLM**  
-OpenAI API · GigaChat API · Google API · Prompt Engineering
-
-**Web & Infrastructure**  
-Docker · NGINX  · HTML/CSS · Jinja2
-
-**Инструменты & Платформы**  
-Git · GitHub · Notion · WordPress · PyCharm · Cursor
-
----
-
-## 🌿 Soft Skills
-
-- **Систематизация и упрощение** — превращаю хаос в порядок, сложное в понятное
-- **Самостоятельность** — беру задачу и довожу до результата
-- **Коммуникация** — объясняю технические вещи простыми словами
-- **Гибкость** — легко адаптируюсь к разным форматам и задачам
-- **Постоянное развитие** — учусь новому каждый день, тестирую идеи на практике
-
----
-
-## 🧩 Проекты & Опыт
-
-**Telegram-боты и автоматизация**  
-Создание ботов на aiogram с интеграцией API, обработка данных в реальном времени
-
-**Автоматизация процессов**  
-n8n workflows для CRM-интеграции, синхронизация данных, уведомления через Telegram
-
-**Работа с данными**  
-Парсинг, обработка Excel/CSV, генерация отчётов, миграция и трансформация данных
-
-**Интеграция AI**  
-Умные ассистенты, LLM APIs, тестирование новых моделей, автоматизация контент-генерации
+*   **AI & LLM Frameworks:** LangChain, Haystack, OpenAI API, GigaChat API, Prompt Engineering
+*   **Векторные БД & Хранилища:** Pinecone, PostgreSQL, SQL
+*   **Архитектура & Деплой:** Docker, Ubuntu Server, NGINX, Cloudflare Tunnels, Bash
+*   **Интеграции & Low-code:** n8n, Webhook-сценарии, REST API
+*   **Языки разработки:** Python 3.13
 
 ---
 
 ## 📬 Контакты
 
-**Telegram:** [@fox67rus](https://t.me/fox67rus)  
-**Email:** pavlova.fx@gmail.com  
-**GitHub:** [fox67rus](https://github.com/fox67rus)
-
----
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=fox67rus&layout=compact&theme=dark&hide=Pascal)
-
----
-
-*Спасибо, что заглянули! Если вы ищете того, кто превращает сложное в понятное, а рутину — в алгоритм, вы по адресу 😉*
+*   **Telegram:** [@fox67rus](https://t.me/fox67rus)
+*   **Email:** pavlova.fx@gmail.com
