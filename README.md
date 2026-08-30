@@ -27,7 +27,19 @@
 
 ---
 
+## 📂 Кейсы
+
+*   **[Aether — Telegram RAG-агент](https://github.com/fox67rus/telegram-rag-assistant)** — персональный ассистент: документы (PDF/DOCX) и заметки в Pinecone, Haystack 2, tools (погода, vision). Изоляция данных по пользователю.
+*   **[Telegram RAG на GigaChat](https://github.com/fox67rus/telegram-rag-agent)** — бот с ответами по базе знаний, краткой памятью диалога в Redis и долгой памятью в Postgres/pgvector.
+*   **[Pomodoro Task Tracker](https://github.com/fox67rus/pomodoroTask)** — веб-сервис задач: Kanban, Pomodoro, FastAPI, PostgreSQL.
+*   **[yt-dlp GUI](https://github.com/fox67rus/yt-dpl-gui)** — десктоп-клиент для загрузок: очередь, профили настроек, CustomTkinter.
+
+Больше работ и описание подхода — на [ai.pavlova-ev.ru](https://ai.pavlova-ev.ru/).
+
+---
+
 ## 📬 Контакты
 
+*   **Сайт:** [ai.pavlova-ev.ru](https://ai.pavlova-ev.ru/)
 *   **Telegram:** [@fox67rus](https://t.me/fox67rus)
 *   **Email:** pavlova.fx@gmail.com
