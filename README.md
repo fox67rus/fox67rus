@@ -6,7 +6,7 @@
 
 ---
 
-## 🧰 Технический стек и компетенции
+## 🧰 Технический стек
 ![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white)
 ![Telegram Bot](https://img.shields.io/badge/Telegram-Bot-blue?logo=telegram)
 ![OpenAI](https://img.shields.io/badge/OpenAI-API-4B0082?logo=openai&logoColor=white)
