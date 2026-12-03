@@ -1,12 +1,24 @@
-# 👋 Привет! Я Лена (@fox67rus)
+# 👋 Привет! Я Елена (@fox67rus)
 
-**AI-инженер: RAG-системы, автоматизация процессов и архитектура**
+**Веб-сервисы, боты и автоматизация на Python и n8n**
 
-Я проектирую и внедряю кастомные ИИ-решения: от сложных RAG-пайплайнов с семантическим поиском до гибридных серверных автоматизаций. Объединяю скорость low-code инструментов с надежностью локальной инфраструктуры и серверного кода на Python.
+работаю удалённо
+
+Делаю программы и автоматизации под задачу: от небольшого скрипта до веб-сервиса или бота. Могу собрать решение на n8n без программирования или написать на Python и разместить на сервере.
 
 ---
 
+## Чем могу помочь
+
+- веб-сервисы: учёт клиентов, сделок и задач, приём заявок, личные кабинеты;
+- боты для Telegram и ВКонтакте: отвечают клиентам, принимают заявки, помогают по базе знаний;
+- автоматизация рутины: данные между таблицами, CRM и мессенджерами, отчёты, уведомления;
+- небольшие программы: сбор данных с сайта, PDF и отчёты, обработка таблиц.
+
 ## 🧰 Технический стек
+
+**Использую:** Python, n8n, Telegram, ВКонтакте, Google Таблицы; подключаю сервисы и CRM через API (работала с Bitrix24).
+
 ![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python&logoColor=white)
 ![Telegram Bot](https://img.shields.io/badge/Telegram-Bot-blue?logo=telegram)
 ![OpenAI](https://img.shields.io/badge/OpenAI-API-4B0082?logo=openai&logoColor=white)
@@ -19,27 +31,13 @@
 ![Bash](https://img.shields.io/badge/Bash-Scripting-4EAA25?logo=gnu-bash&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-Queries-CC2927?logo=amazon-rds&logoColor=white)
 
-*   **AI & LLM Frameworks:** LangChain, Haystack, OpenAI API, GigaChat API, Prompt Engineering
-*   **Векторные БД & Хранилища:** Pinecone, PostgreSQL, SQL
-*   **Архитектура & Деплой:** Docker, Ubuntu Server, NGINX, Cloudflare Tunnels, Bash
-*   **Интеграции & Low-code:** n8n, Webhook-сценарии, REST API
-*   **Языки разработки:** Python 3.13
+## Проекты
 
----
+- **[PulseCRM](https://github.com/fox67rus/miniCRM)** — мини-CRM: клиенты, сделки, задачи, выгрузка отчётов в Google Таблицы. Python, FastAPI. [Демо](https://pulse.leai.store/)
+- **[Foxfocus](https://github.com/fox67rus/foxfocus)** — помощник: разбирает входящий текст на задачи и заметки. Если срока в тексте нет, запись помечается «требует проверки». Python, FastAPI, React.
+- **[Foxline](https://github.com/fox67rus/foxline)** — лендинг для заявок и кабинет оператора. [Демо](https://foxline.leai.store/)
+- Ещё: [Aether](https://github.com/fox67rus/telegram-rag-assistant) — Telegram-ассистент по загруженным документам; [бот на GigaChat](https://github.com/fox67rus/telegram-rag-agent) — ответы по базе знаний.
 
-## 📂 Кейсы
+## Контакты
 
-*   **[Aether — Telegram RAG-агент](https://github.com/fox67rus/telegram-rag-assistant)** — персональный ассистент: документы (PDF/DOCX) и заметки в Pinecone, Haystack 2, tools (погода, vision). Изоляция данных по пользователю.
-*   **[Telegram RAG на GigaChat](https://github.com/fox67rus/telegram-rag-agent)** — бот с ответами по базе знаний, краткой памятью диалога в Redis и долгой памятью в Postgres/pgvector.
-*   **[Pomodoro Task Tracker](https://github.com/fox67rus/pomodoroTask)** — веб-сервис задач: Kanban, Pomodoro, FastAPI, PostgreSQL.
-*   **[yt-dlp GUI](https://github.com/fox67rus/yt-dpl-gui)** — десктоп-клиент для загрузок: очередь, профили настроек, CustomTkinter.
-
-Больше работ и описание подхода — на [ai.pavlova-ev.ru](https://ai.pavlova-ev.ru/).
-
----
-
-## 📬 Контакты
-
-*   **Сайт:** [ai.pavlova-ev.ru](https://ai.pavlova-ev.ru/)
-*   **Telegram:** [@fox67rus](https://t.me/fox67rus)
-*   **Email:** pavlova.fx@gmail.com
+Портфолио: [cv.pavlova-ev.ru](https://cv.pavlova-ev.ru/) · Telegram: [@fox67rus](https://t.me/fox67rus) · почта: pavlova.fx@gmail.com
