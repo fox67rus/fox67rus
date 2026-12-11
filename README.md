@@ -33,10 +33,12 @@
 
 ## Проекты
 
+## Проекты
+
+- **[Pomodoro Task Tracker](https://github.com/fox67rus/pomodoroTask)** — личный трекер задач: Kanban-доска, Pomodoro-таймер, REST API и MCP-сервер для работы через AI-ассистента. Python, FastAPI, PostgreSQL, Docker. [Демо](https://todo.flowofai.ru)
 - **[PulseCRM](https://github.com/fox67rus/miniCRM)** — мини-CRM: клиенты, сделки, задачи, выгрузка отчётов в Google Таблицы. Python, FastAPI. [Демо](https://pulse.leai.store/)
-- **[Foxfocus](https://github.com/fox67rus/foxfocus)** — помощник: разбирает входящий текст на задачи и заметки. Если срока в тексте нет, запись помечается «требует проверки». Python, FastAPI, React.
 - **[Foxline](https://github.com/fox67rus/foxline)** — лендинг для заявок и кабинет оператора. [Демо](https://foxline.leai.store/)
-- Ещё: [Aether](https://github.com/fox67rus/telegram-rag-assistant) — Telegram-ассистент по загруженным документам; [бот на GigaChat](https://github.com/fox67rus/telegram-rag-agent) — ответы по базе знаний.
+- Ещё: [Aether](https://github.com/fox67rus/telegram-rag-assistant) — Telegram-ассистент по загруженным документам; [бот на GigaChat](https://github.com/fox67rus/telegram-rag-agent) — ответы по базе знаний; [Foxfocus](https://github.com/fox67rus/foxfocus) — разбор текста на задачи и заметки.
 
 ## Контакты
 
